@@ -75,6 +75,7 @@ function initialize() {
         }
         profile += '</table>';
         $('#cunliProfile').html(profile);
+        showPopulationPyramid(cunliData[Cunli], CunliTitle);
     });
 }
 

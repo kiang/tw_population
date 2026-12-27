@@ -9,6 +9,7 @@
         <meta property="og:type" content="website">
         <meta property="og:image" content="http://kiang.github.io/tw_population/og-image.png">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+        <link rel="stylesheet" href="taiwan/pyramid.css">
         <style>
             html, body {
                 height: 100%;
@@ -115,6 +116,7 @@
                         <div class="clearfix"></div>
                         <hr>
                         <h2 id="content" class="text-muted">在地圖上滑動或點選以顯示數據</h2>
+                        <div id="populationPyramid" aria-live="polite"></div>
                         <div id="cunliProfile"></div>
                     </div>
                     <div class="col-md-4 col-sm-12 col-xs-12">
@@ -136,6 +138,7 @@
         <script src="taiwan/jquery.csv-0.71.js"></script>
         <script src="taiwan/ColorBar.js"></script>
         <script src="taiwan/topojson.js"></script>
+        <script src="taiwan/pyramid.js"></script>
         <script src="taiwan/main.js"></script>
     </body>
 </html>

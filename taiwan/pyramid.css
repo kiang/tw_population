@@ -1,0 +1,75 @@
+#populationPyramid {
+    margin-bottom: 20px;
+    font-variant-numeric: tabular-nums;
+}
+
+#populationPyramid table {
+    width: 100%;
+    table-layout: fixed;
+    color: #273747;
+}
+
+#populationPyramid caption {
+    color: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#populationPyramid caption small {
+    display: block;
+    font-weight: normal;
+    color: #546573;
+}
+
+#populationPyramid th {
+    text-align: center;
+    font-weight: normal;
+}
+
+#populationPyramid thead th:nth-child(2) {
+    width: 5.5em;
+}
+
+#populationPyramid thead th {
+    padding: 6px 0;
+    font-weight: bold;
+    border-bottom: 1px solid #ccd5db;
+}
+
+#populationPyramid tbody tr:nth-child(odd) {
+    background: #f4f7f9;
+}
+
+#populationPyramid td div {
+    display: grid;
+    grid-template-columns: 4.5ch 1fr;
+    align-items: center;
+    text-align: left;
+    padding: 2px 4px;
+}
+
+#populationPyramid td:last-child div {
+    grid-template-columns: 1fr 4.5ch;
+    text-align: right;
+}
+
+#populationPyramid td:first-child .pyramid-bar {
+    justify-self: end;
+}
+
+#populationPyramid .pyramid-bar {
+    height: 1em;
+    background: currentColor;
+    display: block;
+}
+
+#populationPyramid td:first-child,
+#populationPyramid thead th:first-child {
+    color: #076b80;
+}
+
+#populationPyramid td:last-child,
+#populationPyramid thead th:last-child {
+    color: #aa4326;
+}
